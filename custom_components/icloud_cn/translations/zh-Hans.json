@@ -1,0 +1,40 @@
+{
+    "config": {
+        "abort": {
+            "already_configured": "账户已配置完成"
+        },
+        "error": {
+            "send_verification_code": "无法发送验证码",
+            "validate_verification_code": "无法验证验证码，请选择受信任的设备并重新开始验证"
+        },
+        "step": {
+            "reauth": {
+                "data": {
+                    "password": "密码"
+                }
+            },
+            "trusted_device": {
+                "data": {
+                    "trusted_device": "受信任的设备"
+                },
+                "description": "选择受信任的设备",
+                "title": "iCloud 受信任的设备"
+            },
+            "user": {
+                "data": {
+                    "password": "密码",
+                    "username": "邮箱"
+                },
+                "description": "请输入凭据",
+                "title": "iCloud 凭据"
+            },
+            "verification_code": {
+                "data": {
+                    "verification_code": "验证码"
+                },
+                "description": "请输入您刚刚从 iCloud 收到的验证码",
+                "title": "iCloud 验证码"
+            }
+        }
+    }
+}

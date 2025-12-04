@@ -1,0 +1,12 @@
+{
+  "domain": "icloud_cn",
+  "name": "Apple iCloud ChinaMainLand",
+  "codeowners": ["@longnk"],
+  "config_flow": true,
+  "dependencies": [],
+  "documentation": "https://github.com/longnk/ha-icloud-cn",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/longnk/ha-icloud-cn/issues",
+  "requirements": ["requests>=2.24.0", "keyring>=21.4.0", "keyrings.alt>=3.5.2", "click>=7.1.2", "tzlocal>=4.0", "certifi>=2020.6.20"],
+  "version": "0.0.1"
+}

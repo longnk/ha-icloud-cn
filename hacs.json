@@ -1,0 +1,6 @@
+{
+    "name": "icloud_cn",
+    "render_readme": true,
+    "country": "CN",
+    "homeassistant": "2022.11.2"
+}

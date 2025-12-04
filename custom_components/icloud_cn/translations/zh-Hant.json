@@ -1,0 +1,53 @@
+{
+    "config": {
+        "abort": {
+            "already_configured": "帳號已經設定完成",
+            "no_device": "裝置皆未開啟「尋找我的 iPhone」功能。",
+            "reauth_successful": "重新認證成功"
+        },
+        "error": {
+            "invalid_auth": "驗證碼無效",
+            "send_verification_code": "傳送驗證碼失敗",
+            "validate_verification_code": "驗證輸入驗證碼失敗，請再試一次。"
+        },
+        "step": {
+            "reauth": {
+                "data": {
+                    "password": "密碼"
+                },
+                "description": "先前針對帳號 {username} 所輸入的密碼已失效。請更新密碼以使用此整合。",
+                "title": "重新認證整合"
+            },
+            "reauth_confirm": {
+                "data": {
+                    "password": "密碼"
+                },
+                "description": "先前針對帳號 {username} 所輸入的密碼已失效。請更新密碼以使用此整合。",
+                "title": "重新認證整合"
+            },
+            "trusted_device": {
+                "data": {
+                    "trusted_device": "信任裝置"
+                },
+                "description": "選擇信任裝置",
+                "title": "iCloud 信任裝置"
+            },
+            "user": {
+                "data": {
+                    "password": "密碼",
+                    "username": "電子郵件",
+                    "with_family": "與家人共享"
+                },
+                "description": "輸入憑證",
+                "title": "iCloud 憑證"
+            },
+            "verification_code": {
+                "data": {
+                    "verification_code": "驗證碼"
+                },
+                "description": "請輸入所收到的 iCloud 驗證碼",
+                "title": "iCloud 驗證碼"
+            }
+        }
+    }
+}
